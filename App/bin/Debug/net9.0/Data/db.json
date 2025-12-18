@@ -1,0 +1,1782 @@
+[
+  {
+    "Id": 2,
+    "Mnemmonic": "IQ_COMPANY_NAME"
+  },
+  {
+    "Id": 3,
+    "Mnemmonic": "IQ_FISCAL_Y"
+  },
+  {
+    "Id": 4,
+    "Mnemmonic": "IQ_PERIODDATE_IS"
+  },
+  {
+    "Id": 5,
+    "Mnemmonic": "IQ_FISCAL_Q"
+  },
+  {
+    "Id": 6,
+    "Mnemmonic": "IQ_COUNTRY_NAME"
+  },
+  {
+    "Id": 7,
+    "Mnemmonic": "IQ_COUNTRY_ISO_CODE"
+  },
+  {
+    "Id": 8,
+    "Mnemmonic": "IQ_FILING_CURRENCY"
+  },
+  {
+    "Id": 9,
+    "Mnemmonic": "IQ_EXCHANGE"
+  },
+  {
+    "Id": 10,
+    "Mnemmonic": "IQ_COMPANY_TICKER_NO_EXCH"
+  },
+  {
+    "Id": 11,
+    "Mnemmonic": "IQ_TRADING_CURRENCY"
+  },
+  {
+    "Id": 12,
+    "Mnemmonic": "IQ_LEVERED_FCF"
+  },
+  {
+    "Id": 13,
+    "Mnemmonic": "IQ_TEV"
+  },
+  {
+    "Id": 14,
+    "Mnemmonic": "IQ_REV"
+  },
+  {
+    "Id": 15,
+    "Mnemmonic": "IQ_TOTAL_REV"
+  },
+  {
+    "Id": 16,
+    "Mnemmonic": "IQ_COGS"
+  },
+  {
+    "Id": 17,
+    "Mnemmonic": "IQ_GP"
+  },
+  {
+    "Id": 18,
+    "Mnemmonic": "IQ_SGA_SUPPL"
+  },
+  {
+    "Id": 19,
+    "Mnemmonic": "IQ_RD_EXP"
+  },
+  {
+    "Id": 20,
+    "Mnemmonic": "IQ_TOTAL_OTHER_OPER"
+  },
+  {
+    "Id": 21,
+    "Mnemmonic": "IQ_OPER_INC"
+  },
+  {
+    "Id": 22,
+    "Mnemmonic": "IQ_INTEREST_EXP"
+  },
+  {
+    "Id": 23,
+    "Mnemmonic": "IQ_INTEREST_INVEST_INC"
+  },
+  {
+    "Id": 24,
+    "Mnemmonic": "IQ_NET_INTEREST_EXP"
+  },
+  {
+    "Id": 25,
+    "Mnemmonic": "IQ_EBT_EXCL"
+  },
+  {
+    "Id": 26,
+    "Mnemmonic": "IQ_RESTRUCTURE"
+  },
+  {
+    "Id": 27,
+    "Mnemmonic": "IQ_GAIN_INVEST"
+  },
+  {
+    "Id": 28,
+    "Mnemmonic": "IQ_IPRD"
+  },
+  {
+    "Id": 29,
+    "Mnemmonic": "IQ_EBT"
+  },
+  {
+    "Id": 30,
+    "Mnemmonic": "IQ_INC_TAX"
+  },
+  {
+    "Id": 31,
+    "Mnemmonic": "IQ_NI_COMPANY"
+  },
+  {
+    "Id": 32,
+    "Mnemmonic": "IQ_NI"
+  },
+  {
+    "Id": 33,
+    "Mnemmonic": "IQ_NI_AVAIL_INCL"
+  },
+  {
+    "Id": 34,
+    "Mnemmonic": "IQ_NI_AVAIL_EXCL"
+  },
+  {
+    "Id": 35,
+    "Mnemmonic": "IQ_EBITDA"
+  },
+  {
+    "Id": 36,
+    "Mnemmonic": "IQ_EBITA"
+  },
+  {
+    "Id": 37,
+    "Mnemmonic": "IQ_EFFECT_TAX_RATE"
+  },
+  {
+    "Id": 38,
+    "Mnemmonic": "IQ_CASH_EQUIV"
+  },
+  {
+    "Id": 39,
+    "Mnemmonic": "IQ_ST_INVEST"
+  },
+  {
+    "Id": 40,
+    "Mnemmonic": "IQ_CASH_ST_INVEST"
+  },
+  {
+    "Id": 41,
+    "Mnemmonic": "IQ_AR"
+  },
+  {
+    "Id": 42,
+    "Mnemmonic": "IQ_OTHER_RECEIV"
+  },
+  {
+    "Id": 43,
+    "Mnemmonic": "IQ_TOTAL_RECEIV"
+  },
+  {
+    "Id": 44,
+    "Mnemmonic": "IQ_INVENTORY"
+  },
+  {
+    "Id": 45,
+    "Mnemmonic": "IQ_DEF_TAX_ASSETS_CURRENT"
+  },
+  {
+    "Id": 46,
+    "Mnemmonic": "IQ_OTHER_CA_SUPPL"
+  },
+  {
+    "Id": 47,
+    "Mnemmonic": "IQ_TOTAL_CA"
+  },
+  {
+    "Id": 48,
+    "Mnemmonic": "IQ_GPPE"
+  },
+  {
+    "Id": 49,
+    "Mnemmonic": "IQ_AD"
+  },
+  {
+    "Id": 50,
+    "Mnemmonic": "IQ_NPPE"
+  },
+  {
+    "Id": 51,
+    "Mnemmonic": "IQ_LT_INVEST"
+  },
+  {
+    "Id": 52,
+    "Mnemmonic": "IQ_GW"
+  },
+  {
+    "Id": 53,
+    "Mnemmonic": "IQ_OTHER_INTAN"
+  },
+  {
+    "Id": 54,
+    "Mnemmonic": "IQ_DEF_TAX_ASSETS_LT"
+  },
+  {
+    "Id": 55,
+    "Mnemmonic": "IQ_OTHER_LT_ASSETS"
+  },
+  {
+    "Id": 56,
+    "Mnemmonic": "IQ_TOTAL_ASSETS"
+  },
+  {
+    "Id": 57,
+    "Mnemmonic": "IQ_AP"
+  },
+  {
+    "Id": 58,
+    "Mnemmonic": "IQ_AE"
+  },
+  {
+    "Id": 59,
+    "Mnemmonic": "IQ_UNEARN_REV_CURRENT"
+  },
+  {
+    "Id": 60,
+    "Mnemmonic": "IQ_OTHER_CL_SUPPL"
+  },
+  {
+    "Id": 61,
+    "Mnemmonic": "IQ_TOTAL_CL"
+  },
+  {
+    "Id": 62,
+    "Mnemmonic": "IQ_LT_DEBT"
+  },
+  {
+    "Id": 63,
+    "Mnemmonic": "IQ_DEF_TAX_LIAB_LT"
+  },
+  {
+    "Id": 64,
+    "Mnemmonic": "IQ_TOTAL_LIAB"
+  },
+  {
+    "Id": 65,
+    "Mnemmonic": "IQ_COMMON"
+  },
+  {
+    "Id": 66,
+    "Mnemmonic": "IQ_RE"
+  },
+  {
+    "Id": 67,
+    "Mnemmonic": "IQ_OTHER_EQUITY"
+  },
+  {
+    "Id": 68,
+    "Mnemmonic": "IQ_TOTAL_COMMON_EQUITY"
+  },
+  {
+    "Id": 69,
+    "Mnemmonic": "IQ_TOTAL_LIAB_EQUITY"
+  },
+  {
+    "Id": 70,
+    "Mnemmonic": "IQ_NI_CF"
+  },
+  {
+    "Id": 71,
+    "Mnemmonic": "IQ_DA_SUPPL_CF"
+  },
+  {
+    "Id": 72,
+    "Mnemmonic": "IQ_GW_INTAN_AMORT_CF"
+  },
+  {
+    "Id": 73,
+    "Mnemmonic": "IQ_DA_CF"
+  },
+  {
+    "Id": 74,
+    "Mnemmonic": "IQ_OTHER_AMORT"
+  },
+  {
+    "Id": 75,
+    "Mnemmonic": "IQ_ASSET_WRITEDOWN_CF"
+  },
+  {
+    "Id": 76,
+    "Mnemmonic": "IQ_GAIN_ASSETS_CF"
+  },
+  {
+    "Id": 77,
+    "Mnemmonic": "IQ_GAIN_INVEST_CF"
+  },
+  {
+    "Id": 78,
+    "Mnemmonic": "IQ_STOCK_BASED_CF"
+  },
+  {
+    "Id": 79,
+    "Mnemmonic": "IQ_OTHER_OPER_ACT"
+  },
+  {
+    "Id": 80,
+    "Mnemmonic": "IQ_CHANGE_AR"
+  },
+  {
+    "Id": 81,
+    "Mnemmonic": "IQ_CHANGE_INVENTORY"
+  },
+  {
+    "Id": 82,
+    "Mnemmonic": "IQ_CHANGE_AP"
+  },
+  {
+    "Id": 83,
+    "Mnemmonic": "IQ_CHANGE_OTHER_NET_OPER_ASSETS"
+  },
+  {
+    "Id": 84,
+    "Mnemmonic": "IQ_CASH_OPER"
+  },
+  {
+    "Id": 85,
+    "Mnemmonic": "IQ_CAPEX"
+  },
+  {
+    "Id": 86,
+    "Mnemmonic": "IQ_CASH_ACQUIRE_CF"
+  },
+  {
+    "Id": 87,
+    "Mnemmonic": "IQ_INVEST_SECURITY_CF"
+  },
+  {
+    "Id": 88,
+    "Mnemmonic": "IQ_OTHER_INVEST_ACT_SUPPL"
+  },
+  {
+    "Id": 89,
+    "Mnemmonic": "IQ_CASH_INVEST"
+  },
+  {
+    "Id": 90,
+    "Mnemmonic": "IQ_COMMON_ISSUED"
+  },
+  {
+    "Id": 91,
+    "Mnemmonic": "IQ_CASH_FINAN"
+  },
+  {
+    "Id": 92,
+    "Mnemmonic": "IQ_NET_CHANGE"
+  },
+  {
+    "Id": 93,
+    "Mnemmonic": "IQ_BUS_SEG_NAME"
+  },
+  {
+    "Id": 94,
+    "Mnemmonic": "IQ_BUS_SEG_REV"
+  },
+  {
+    "Id": 95,
+    "Mnemmonic": "IQ_GEO_SEG_NAME"
+  },
+  {
+    "Id": 96,
+    "Mnemmonic": "IQ_GEO_SEG_REV"
+  },
+  {
+    "Id": 97,
+    "Mnemmonic": "IQ_MARKETCAP"
+  },
+  {
+    "Id": 98,
+    "Mnemmonic": "IQ_SHARESOUTSTANDING"
+  },
+  {
+    "Id": 99,
+    "Mnemmonic": "IQ_YEARHIGH"
+  },
+  {
+    "Id": 100,
+    "Mnemmonic": "IQ_YEARLOW"
+  },
+  {
+    "Id": 101,
+    "Mnemmonic": "IQ_DILUT_WEIGHT"
+  },
+  {
+    "Id": 102,
+    "Mnemmonic": "IQ_BUSINESS_DESCRIPTION"
+  },
+  {
+    "Id": 103,
+    "Mnemmonic": "IQ_EBITDA_MARGIN"
+  },
+  {
+    "Id": 104,
+    "Mnemmonic": "IQ_GROSS_MARGIN"
+  },
+  {
+    "Id": 105,
+    "Mnemmonic": "IQ_SGA"
+  },
+  {
+    "Id": 106,
+    "Mnemmonic": "IQ_LFCF_MARGIN"
+  },
+  {
+    "Id": 107,
+    "Mnemmonic": "IQ_UFCF_MARGIN"
+  },
+  {
+    "Id": 108,
+    "Mnemmonic": "IQ_AR_TURNS"
+  },
+  {
+    "Id": 109,
+    "Mnemmonic": "IQ_RETURN_EQUITY"
+  },
+  {
+    "Id": 110,
+    "Mnemmonic": "IQ_NI_MARGIN"
+  },
+  {
+    "Id": 111,
+    "Mnemmonic": "IQ_TOTAL_EMPLOYEES"
+  },
+  {
+    "Id": 112,
+    "Mnemmonic": "IQ_RD_EXP_FN"
+  },
+  {
+    "Id": 113,
+    "Mnemmonic": "IQ_EBITA_MARGIN"
+  },
+  {
+    "Id": 114,
+    "Mnemmonic": "IQ_EBIT_MARGIN"
+  },
+  {
+    "Id": 115,
+    "Mnemmonic": "IQ_INVENTORY_TURNS"
+  },
+  {
+    "Id": 116,
+    "Mnemmonic": "IQ_BUS_SEG_OPER_INC"
+  },
+  {
+    "Id": 117,
+    "Mnemmonic": "IQ_BUS_SEG_ASSETS"
+  },
+  {
+    "Id": 118,
+    "Mnemmonic": "IQ_GEO_SEG_ASSETS"
+  },
+  {
+    "Id": 119,
+    "Mnemmonic": "IQ_UNLEVERED_FCF"
+  },
+  {
+    "Id": 120,
+    "Mnemmonic": "IQ_ASSET_TURNS"
+  },
+  {
+    "Id": 121,
+    "Mnemmonic": "IQ_EST_REV_SURPRISE_PERCENT_CIQ"
+  },
+  {
+    "Id": 122,
+    "Mnemmonic": "IQ_EST_EPS_NORM_SURPRISE_PERCENT_CIQ"
+  },
+  {
+    "Id": 123,
+    "Mnemmonic": "IQ_PENSION_TOTAL_EXP"
+  },
+  {
+    "Id": 124,
+    "Mnemmonic": "IQ_TOTAL_DEBT_EQUITY"
+  },
+  {
+    "Id": 125,
+    "Mnemmonic": "IQ_DAYS_INVENTORY_OUT"
+  },
+  {
+    "Id": 126,
+    "Mnemmonic": "IQ_DAYS_SALES_OUT"
+  },
+  {
+    "Id": 127,
+    "Mnemmonic": "IQ_CASH_CONVERSION"
+  },
+  {
+    "Id": 128,
+    "Mnemmonic": "IQ_DAYS_PAYABLE_OUT"
+  },
+  {
+    "Id": 129,
+    "Mnemmonic": "IQ_NET_WORKING_CAP"
+  },
+  {
+    "Id": 130,
+    "Mnemmonic": "IQ_OTHER_ASSETS"
+  },
+  {
+    "Id": 131,
+    "Mnemmonic": "IQ_EXTRA_ACC_ITEMS"
+  },
+  {
+    "Id": 132,
+    "Mnemmonic": "IQ_CURRENT_PORT_DEBT"
+  },
+  {
+    "Id": 133,
+    "Mnemmonic": "IQ_TAX_BENEFIT_OPTIONS"
+  },
+  {
+    "Id": 134,
+    "Mnemmonic": "IQ_COMMON_REP"
+  },
+  {
+    "Id": 135,
+    "Mnemmonic": "IQ_UNEARN_REV_LT"
+  },
+  {
+    "Id": 136,
+    "Mnemmonic": "IQ_OTHER_LIAB_LT"
+  },
+  {
+    "Id": 137,
+    "Mnemmonic": "IQ_LT_DEBT_REPAID"
+  },
+  {
+    "Id": 138,
+    "Mnemmonic": "IQ_TOTAL_DEBT_REPAID"
+  },
+  {
+    "Id": 139,
+    "Mnemmonic": "IQ_EST_EPS_REPORT_SURPRISE_PERCENT_CIQ"
+  },
+  {
+    "Id": 140,
+    "Mnemmonic": "IQ_INC_TAX_PAY_CURRENT"
+  },
+  {
+    "Id": 141,
+    "Mnemmonic": "IQ_CHANGE_UNEARN_REV"
+  },
+  {
+    "Id": 142,
+    "Mnemmonic": "IQ_SALE_INTAN_CF"
+  },
+  {
+    "Id": 143,
+    "Mnemmonic": "IQ_OTHER_FINANCE_ACT_SUPPL"
+  },
+  {
+    "Id": 144,
+    "Mnemmonic": "IQ_DEF_CHARGES_LT"
+  },
+  {
+    "Id": 145,
+    "Mnemmonic": "IQ_CURRENCY_GAIN"
+  },
+  {
+    "Id": 146,
+    "Mnemmonic": "IQ_RESTRICTED_CASH"
+  },
+  {
+    "Id": 147,
+    "Mnemmonic": "IQ_COMMON_DIV_CF"
+  },
+  {
+    "Id": 148,
+    "Mnemmonic": "IQ_ANNUALIZED_DIVIDEND"
+  },
+  {
+    "Id": 149,
+    "Mnemmonic": "IQ_DIVIDEND_YIELD"
+  },
+  {
+    "Id": 150,
+    "Mnemmonic": "IQ_TRADING_ASSETS"
+  },
+  {
+    "Id": 151,
+    "Mnemmonic": "IQ_LT_DEBT_ISSUED"
+  },
+  {
+    "Id": 152,
+    "Mnemmonic": "IQ_TOTAL_DEBT_ISSUED"
+  },
+  {
+    "Id": 153,
+    "Mnemmonic": "IQ_ST_DEBT"
+  },
+  {
+    "Id": 154,
+    "Mnemmonic": "IQ_ST_DEBT_ISSUED"
+  },
+  {
+    "Id": 155,
+    "Mnemmonic": "IQ_ST_DEBT_REPAID"
+  },
+  {
+    "Id": 156,
+    "Mnemmonic": "IQ_CURRENT_PORT_LEASES"
+  },
+  {
+    "Id": 157,
+    "Mnemmonic": "IQ_CAPITAL_LEASES"
+  },
+  {
+    "Id": 158,
+    "Mnemmonic": "IQ_PREF_OTHER"
+  },
+  {
+    "Id": 159,
+    "Mnemmonic": "IQ_APIC"
+  },
+  {
+    "Id": 160,
+    "Mnemmonic": "IQ_CHANGE_INC_TAX"
+  },
+  {
+    "Id": 161,
+    "Mnemmonic": "IQ_BUS_SEG_NI"
+  },
+  {
+    "Id": 162,
+    "Mnemmonic": "IQ_BUS_SEG_CAPEX"
+  },
+  {
+    "Id": 163,
+    "Mnemmonic": "IQ_BUS_SEG_INC_TAX"
+  },
+  {
+    "Id": 164,
+    "Mnemmonic": "IQ_PREPAID_EXP"
+  },
+  {
+    "Id": 165,
+    "Mnemmonic": "IQ_FX"
+  },
+  {
+    "Id": 166,
+    "Mnemmonic": "IQ_CLOSEPRICE"
+  },
+  {
+    "Id": 167,
+    "Mnemmonic": "IQ_LEGAL_SETTLE"
+  },
+  {
+    "Id": 168,
+    "Mnemmonic": "IQ_OTHER_UNUSUAL_SUPPL"
+  },
+  {
+    "Id": 169,
+    "Mnemmonic": "IQ_VOLUME"
+  },
+  {
+    "Id": 170,
+    "Mnemmonic": "IQ_GAIN_ASSETS"
+  },
+  {
+    "Id": 171,
+    "Mnemmonic": "IQ_DO"
+  },
+  {
+    "Id": 172,
+    "Mnemmonic": "IQ_DO_CF"
+  },
+  {
+    "Id": 173,
+    "Mnemmonic": "IQ_DIVEST_CF"
+  },
+  {
+    "Id": 174,
+    "Mnemmonic": "IQ_ASSET_WRITEDOWN"
+  },
+  {
+    "Id": 175,
+    "Mnemmonic": "IQ_LOANS_RECEIV_LT"
+  },
+  {
+    "Id": 176,
+    "Mnemmonic": "IQ_SALE_PPE_CF"
+  },
+  {
+    "Id": 177,
+    "Mnemmonic": "IQ_ST_NOTE_RECEIV"
+  },
+  {
+    "Id": 178,
+    "Mnemmonic": "IQ_MERGER"
+  },
+  {
+    "Id": 179,
+    "Mnemmonic": "IQ_MISC_ADJUST_CF"
+  },
+  {
+    "Id": 180,
+    "Mnemmonic": "IQ_OTHER_OPER"
+  },
+  {
+    "Id": 181,
+    "Mnemmonic": "IQ_GEO_SEG_OPER_INC"
+  },
+  {
+    "Id": 182,
+    "Mnemmonic": "IQ_TREASURY"
+  },
+  {
+    "Id": 183,
+    "Mnemmonic": "IQ_INC_EQUITY"
+  },
+  {
+    "Id": 184,
+    "Mnemmonic": "IQ_GEO_SEG_CAPEX"
+  },
+  {
+    "Id": 185,
+    "Mnemmonic": "IQ_STOCK_OPTIONS_COMP"
+  },
+  {
+    "Id": 186,
+    "Mnemmonic": "IQ_SPECIAL_DIV_CF"
+  },
+  {
+    "Id": 187,
+    "Mnemmonic": "IQ_IMPAIRMENT_GW"
+  },
+  {
+    "Id": 188,
+    "Mnemmonic": "IQ_DEF_TAX_LIAB_CURRENT"
+  },
+  {
+    "Id": 189,
+    "Mnemmonic": "IQ_AR_LT"
+  },
+  {
+    "Id": 190,
+    "Mnemmonic": "IQ_INT_INV_INC"
+  },
+  {
+    "Id": 191,
+    "Mnemmonic": "IQ_GEO_SEG_NI"
+  },
+  {
+    "Id": 192,
+    "Mnemmonic": "IQ_OTHER_REV_SUPPL"
+  },
+  {
+    "Id": 193,
+    "Mnemmonic": "IQ_GEO_SEG_INC_TAX"
+  },
+  {
+    "Id": 194,
+    "Mnemmonic": "IQ_CHANGE_TRADING_ASSETS"
+  },
+  {
+    "Id": 195,
+    "Mnemmonic": "IQ_MINORITY_INTEREST_IS"
+  },
+  {
+    "Id": 196,
+    "Mnemmonic": "IQ_MINORITY_INTEREST"
+  },
+  {
+    "Id": 197,
+    "Mnemmonic": "IQ_PREF_DIV_OTHER"
+  },
+  {
+    "Id": 198,
+    "Mnemmonic": "IQ_PREF_ISSUED"
+  },
+  {
+    "Id": 199,
+    "Mnemmonic": "IQ_FIN_DIV_REV"
+  },
+  {
+    "Id": 200,
+    "Mnemmonic": "IQ_FIN_DIV_EXP"
+  },
+  {
+    "Id": 201,
+    "Mnemmonic": "IQ_INS_DIV_EXP"
+  },
+  {
+    "Id": 202,
+    "Mnemmonic": "IQ_FIN_DIV_INT_EXP"
+  },
+  {
+    "Id": 203,
+    "Mnemmonic": "IQ_FIN_DIV_LOANS_CURRENT"
+  },
+  {
+    "Id": 204,
+    "Mnemmonic": "IQ_FIN_DIV_ASSETS_CURRENT"
+  },
+  {
+    "Id": 205,
+    "Mnemmonic": "IQ_FIN_DIV_ASSETS_LT"
+  },
+  {
+    "Id": 206,
+    "Mnemmonic": "IQ_FIN_DIV_DEBT_CURRENT"
+  },
+  {
+    "Id": 207,
+    "Mnemmonic": "IQ_FIN_DIV_LIAB_CURRENT"
+  },
+  {
+    "Id": 208,
+    "Mnemmonic": "IQ_FIN_DIV_DEBT_LT"
+  },
+  {
+    "Id": 209,
+    "Mnemmonic": "IQ_FIN_DIV_LIAB_LT"
+  },
+  {
+    "Id": 210,
+    "Mnemmonic": "IQ_INVEST_LOANS_CF"
+  },
+  {
+    "Id": 211,
+    "Mnemmonic": "IQ_PENSION_SERVICE_COST"
+  },
+  {
+    "Id": 212,
+    "Mnemmonic": "IQ_MINORITY_INTEREST_CF"
+  },
+  {
+    "Id": 213,
+    "Mnemmonic": "IQ_GW_INTAN_AMORT"
+  },
+  {
+    "Id": 214,
+    "Mnemmonic": "IQ_CREDIT_LOSS_CF"
+  },
+  {
+    "Id": 215,
+    "Mnemmonic": "IQ_PREF_DIV_CF"
+  },
+  {
+    "Id": 216,
+    "Mnemmonic": "IQ_PREF_REP"
+  },
+  {
+    "Id": 217,
+    "Mnemmonic": "IQ_PROV_BAD_DEBTS_CF"
+  },
+  {
+    "Id": 218,
+    "Mnemmonic": "IQ_LOANS_FOR_SALE"
+  },
+  {
+    "Id": 219,
+    "Mnemmonic": "IQ_PREF_REDEEM"
+  },
+  {
+    "Id": 220,
+    "Mnemmonic": "IQ_COMMON_PREF_DIV_CF"
+  },
+  {
+    "Id": 221,
+    "Mnemmonic": "IQ_PENSION"
+  },
+  {
+    "Id": 222,
+    "Mnemmonic": "IQ_INS_SETTLE"
+  },
+  {
+    "Id": 223,
+    "Mnemmonic": "IQ_EXPLORE_DRILL"
+  },
+  {
+    "Id": 224,
+    "Mnemmonic": "IQ_PREF_NON_REDEEM"
+  },
+  {
+    "Id": 225,
+    "Mnemmonic": "IQ_CHANGE_DEF_TAX"
+  },
+  {
+    "Id": 226,
+    "Mnemmonic": "IQ_STOCK_BASED"
+  },
+  {
+    "Id": 227,
+    "Mnemmonic": "IQ_GAIN_INVEST_REV"
+  },
+  {
+    "Id": 228,
+    "Mnemmonic": "IQ_FIN_DIV_LOANS_LT"
+  },
+  {
+    "Id": 229,
+    "Mnemmonic": "IQ_WTD_AVG_IR_TOTAL_DEBT"
+  },
+  {
+    "Id": 230,
+    "Mnemmonic": "IQ_GAIN_ASSETS_REV"
+  },
+  {
+    "Id": 231,
+    "Mnemmonic": "IQ_PROV_BAD_DEBTS"
+  },
+  {
+    "Id": 232,
+    "Mnemmonic": "IQ_PRE_OPEN_COST"
+  },
+  {
+    "Id": 233,
+    "Mnemmonic": "VR_COGS_PCT_TOTAL_REV_ANN_BKU"
+  },
+  {
+    "Id": 234,
+    "Mnemmonic": "VR_SGA_PCT_TOTAL_REV_ANN_BKF"
+  },
+  {
+    "Id": 235,
+    "Mnemmonic": "VR_3_YR_REV_CAGR_ANN_BJX"
+  },
+  {
+    "Id": 236,
+    "Mnemmonic": "VR_SALES_GR_ANN_BJW"
+  },
+  {
+    "Id": 237,
+    "Mnemmonic": "VR_SGA_REV_3_YR_AVE_ANN_BKI"
+  },
+  {
+    "Id": 238,
+    "Mnemmonic": "VR_REV_EMP_ANN_BJU"
+  },
+  {
+    "Id": 239,
+    "Mnemmonic": "VR_REV_NET_PPE_ANN_RE"
+  },
+  {
+    "Id": 240,
+    "Mnemmonic": "VR_RD_REV_3_YR_AVE_ANN_BKS"
+  },
+  {
+    "Id": 241,
+    "Mnemmonic": "VR_SGA_REV_PCT_QTR_RD"
+  },
+  {
+    "Id": 242,
+    "Mnemmonic": "VR_OPER_MAR_ANN_BKW"
+  },
+  {
+    "Id": 243,
+    "Mnemmonic": "VR_CAPEX_REV_ANN_BLE"
+  },
+  {
+    "Id": 244,
+    "Mnemmonic": "VR_REV_NET_PPE_QTR_BKL"
+  },
+  {
+    "Id": 245,
+    "Mnemmonic": "VR_REV_EMP_K_ANN_RN"
+  },
+  {
+    "Id": 246,
+    "Mnemmonic": "VR_CAPEX_MILLIONS_ANN_VO"
+  },
+  {
+    "Id": 247,
+    "Mnemmonic": "VR_GROSS_PROFIT_ANN_AS"
+  },
+  {
+    "Id": 248,
+    "Mnemmonic": "VR_CAGR"
+  },
+  {
+    "Id": 249,
+    "Mnemmonic": "IQ_CLOSEPRICE_ADJ"
+  },
+  {
+    "Id": 250,
+    "Mnemmonic": "IQ_INC_EQUITY_CF"
+  },
+  {
+    "Id": 251,
+    "Mnemmonic": "VR_STOCK_PR_GR_ANN_BLL"
+  },
+  {
+    "Id": 252,
+    "Mnemmonic": "VR_EV_GR_ANN_BLN"
+  },
+  {
+    "Id": 253,
+    "Mnemmonic": "VR_RD_GR_ANN_BJZ"
+  },
+  {
+    "Id": 254,
+    "Mnemmonic": "VR_SGA_GR_ANN_BKA"
+  },
+  {
+    "Id": 255,
+    "Mnemmonic": "VR_GROS_MAR_GR_ANN_BKZ"
+  },
+  {
+    "Id": 256,
+    "Mnemmonic": "VR_EBITDA_MAR_GR_ANN_BKE"
+  },
+  {
+    "Id": 257,
+    "Mnemmonic": "VR_OPER_MAR_GR_ANN_BKX"
+  },
+  {
+    "Id": 258,
+    "Mnemmonic": "VR_COGS_REV_GR_BKV"
+  },
+  {
+    "Id": 259,
+    "Mnemmonic": "VR_SGA_REV_GR_ANN_BKJ"
+  },
+  {
+    "Id": 260,
+    "Mnemmonic": "VR_CAPEX_REV_GR_ANN_BLF"
+  },
+  {
+    "Id": 261,
+    "Mnemmonic": "VR_LEV_FCF_GR_ANN_BLD"
+  },
+  {
+    "Id": 262,
+    "Mnemmonic": "VR_UNLEV_FCF_MAR_GR_ANN_BLB"
+  },
+  {
+    "Id": 263,
+    "Mnemmonic": "VR_REV_NET_PPE_GR_ANN_BKM"
+  },
+  {
+    "Id": 264,
+    "Mnemmonic": "VR_REV_EMP_GR_ANN_BJV"
+  },
+  {
+    "Id": 265,
+    "Mnemmonic": "VR_AR_TURN_GR_ANN_BLH"
+  },
+  {
+    "Id": 266,
+    "Mnemmonic": "VR_INV_TURN_GR_ANN_BKO"
+  },
+  {
+    "Id": 267,
+    "Mnemmonic": "VR_ROE_GR_ANN_BLJ"
+  },
+  {
+    "Id": 268,
+    "Mnemmonic": "IQ_EBIT"
+  },
+  {
+    "Id": 269,
+    "Mnemmonic": "IQ_OG_DEVELOPMENT_COSTS"
+  },
+  {
+    "Id": 270,
+    "Mnemmonic": "IQ_OG_TOTAL_OIL_PRODUCTION"
+  },
+  {
+    "Id": 271,
+    "Mnemmonic": "IQ_OG_TOTAL_GAS_PRODUCTION"
+  },
+  {
+    "Id": 272,
+    "Mnemmonic": "IQ_TOTAL_PROVED_RESERVES_OIL"
+  },
+  {
+    "Id": 273,
+    "Mnemmonic": "IQ_OG_STANDARDIZED_DCF"
+  },
+  {
+    "Id": 274,
+    "Mnemmonic": "IQ_OG_NET_TOTAL_WELLS_DRILLED"
+  },
+  {
+    "Id": 275,
+    "Mnemmonic": "IQ_OG_TOTAL_EST_PROVED_RESERVES_GAS"
+  },
+  {
+    "Id": 276,
+    "Mnemmonic": "IQ_OG_NET_PRODUCTIVE_WELLS_TOTAL"
+  },
+  {
+    "Id": 277,
+    "Mnemmonic": "IQ_OG_GROSS_PRODUCTIVE_WELLS_TOTAL"
+  },
+  {
+    "Id": 278,
+    "Mnemmonic": "IQ_SAME_STORE_TOTAL"
+  },
+  {
+    "Id": 279,
+    "Mnemmonic": "IQ_RETAIL_TOTAL_STORES"
+  },
+  {
+    "Id": 280,
+    "Mnemmonic": "IQ_RETAIL_STORE_SELLING_AREA"
+  },
+  {
+    "Id": 281,
+    "Mnemmonic": "VR_PROD_PROVEN_RESRV"
+  },
+  {
+    "Id": 282,
+    "Mnemmonic": "VR_NPA_BY_TOT_EQUITY"
+  },
+  {
+    "Id": 283,
+    "Mnemmonic": "VR_ROCE"
+  },
+  {
+    "Id": 284,
+    "Mnemmonic": "VR_SALARIES_BY_REV_PCT"
+  },
+  {
+    "Id": 285,
+    "Mnemmonic": "VR_REV_BY_GROSS_PRODUCTIVE_WELLS"
+  },
+  {
+    "Id": 286,
+    "Mnemmonic": "VR_TOT_ASSET_TURNOVER"
+  },
+  {
+    "Id": 287,
+    "Mnemmonic": "VR_DEV_PROD_COSTS_REVENUE"
+  },
+  {
+    "Id": 288,
+    "Mnemmonic": "VR_OTHER_COSTS"
+  },
+  {
+    "Id": 289,
+    "Mnemmonic": "VR_TOT_LOANS_BY_TOT_ASSETS"
+  },
+  {
+    "Id": 290,
+    "Mnemmonic": "VR_POLICY_BENEFITS_PERCENT"
+  },
+  {
+    "Id": 291,
+    "Mnemmonic": "VR_ASSET_COVER_RATIO"
+  },
+  {
+    "Id": 292,
+    "Mnemmonic": "VR_TOT_LOAN_GROWTH"
+  },
+  {
+    "Id": 293,
+    "Mnemmonic": "VR_CROCI"
+  },
+  {
+    "Id": 294,
+    "Mnemmonic": "VR_PREMIUMS_NET_GROSS_PERCENT"
+  },
+  {
+    "Id": 295,
+    "Mnemmonic": "VR_CURR_ASSETS_BY_TOT_ASSETS"
+  },
+  {
+    "Id": 296,
+    "Mnemmonic": "VR_SGA_SQ_FT"
+  },
+  {
+    "Id": 297,
+    "Mnemmonic": "VR_EBT_MARGIN_PRE_COST"
+  },
+  {
+    "Id": 298,
+    "Mnemmonic": "VR_TOTAL_PROVEN_RESERVES_MMBOE"
+  },
+  {
+    "Id": 299,
+    "Mnemmonic": "VR_PROVEN_RESRV_LIFE_INDEX_YRS"
+  },
+  {
+    "Id": 300,
+    "Mnemmonic": "VR_FUTURE_DCF_MARGIN"
+  },
+  {
+    "Id": 301,
+    "Mnemmonic": "VR_DEV_PROD_COSTS"
+  },
+  {
+    "Id": 302,
+    "Mnemmonic": "VR_GMROI"
+  },
+  {
+    "Id": 303,
+    "Mnemmonic": "VR_EBT_MARGIN"
+  },
+  {
+    "Id": 304,
+    "Mnemmonic": "VR_INTEREST_EARNING_ASSETS"
+  },
+  {
+    "Id": 305,
+    "Mnemmonic": "VR_COST_TO_INC_RATIO"
+  },
+  {
+    "Id": 306,
+    "Mnemmonic": "VR_NET_WELLS_DRLD_TOT_NET_PROD_WELLS"
+  },
+  {
+    "Id": 307,
+    "Mnemmonic": "VR_EBIT_SQ_FT"
+  },
+  {
+    "Id": 308,
+    "Mnemmonic": "VR_AVG_SALES_PER_STORE"
+  },
+  {
+    "Id": 309,
+    "Mnemmonic": "VR_CASH_TO_TOT_ASSETS"
+  },
+  {
+    "Id": 310,
+    "Mnemmonic": "VR_TOT_REV_BY_FTE"
+  },
+  {
+    "Id": 311,
+    "Mnemmonic": "VR_REVENUE_MEMBERSHIP"
+  },
+  {
+    "Id": 312,
+    "Mnemmonic": "VR_SALES_SQ_FT"
+  },
+  {
+    "Id": 313,
+    "Mnemmonic": "VR_TOT_DEP_BY_TOT_EQUITY"
+  },
+  {
+    "Id": 314,
+    "Mnemmonic": "VR_REV_BY_NET_PRODUCTIVE_WELLS"
+  },
+  {
+    "Id": 315,
+    "Mnemmonic": "VR_TOTAL_REV_INT_AND_NON_INT_INC"
+  },
+  {
+    "Id": 316,
+    "Mnemmonic": "VR_OTH_OPER_EXP_BY_REV"
+  },
+  {
+    "Id": 317,
+    "Mnemmonic": "VR_INTEREST_INT_AND_NON_INT_INC_SHARE"
+  },
+  {
+    "Id": 318,
+    "Mnemmonic": "IQ_NET_INT_MARGIN"
+  },
+  {
+    "Id": 319,
+    "Mnemmonic": "IQ_INT_INC_TOTAL"
+  },
+  {
+    "Id": 320,
+    "Mnemmonic": "IQ_NON_INT_INC"
+  },
+  {
+    "Id": 321,
+    "Mnemmonic": "IQ_NET_INT_INC_BNK"
+  },
+  {
+    "Id": 322,
+    "Mnemmonic": "IQ_GROSS_LOANS"
+  },
+  {
+    "Id": 323,
+    "Mnemmonic": "IQ_NON_PERF_LOANS_TOTAL_LOANS"
+  },
+  {
+    "Id": 324,
+    "Mnemmonic": "IQ_NON_PERF_LOANS_TOTAL_ASSETS"
+  },
+  {
+    "Id": 325,
+    "Mnemmonic": "IQ_NON_PERF_ASSETS_TOTAL_ASSETS"
+  },
+  {
+    "Id": 326,
+    "Mnemmonic": "IQ_HC_SALARIES_PCT_REV"
+  },
+  {
+    "Id": 327,
+    "Mnemmonic": "IQ_EBT_EXCL_BNK"
+  },
+  {
+    "Id": 328,
+    "Mnemmonic": "IQ_TOTAL_CAPITAL_RATIO"
+  },
+  {
+    "Id": 329,
+    "Mnemmonic": "IQ_GROSS_LOANS_TOTAL_DEPOSITS"
+  },
+  {
+    "Id": 330,
+    "Mnemmonic": "VR_DIVERSIFICATION_RATIO"
+  },
+  {
+    "Id": 331,
+    "Mnemmonic": "IQ_LOSS_TO_NET_EARNED"
+  },
+  {
+    "Id": 332,
+    "Mnemmonic": "IQ_NET_PREMIUM_WRITTEN_STATUTORY_SURPLUS"
+  },
+  {
+    "Id": 333,
+    "Mnemmonic": "IQ_NET_PREMIUMS_WRITTEN_AVG_ASSETS"
+  },
+  {
+    "Id": 334,
+    "Mnemmonic": "IQ_MC_RATIO"
+  },
+  {
+    "Id": 335,
+    "Mnemmonic": "IQ_ADMIN_RATIO"
+  },
+  {
+    "Id": 336,
+    "Mnemmonic": "VR_DEV_PROD_BY_REV_3YR_CAGR"
+  },
+  {
+    "Id": 337,
+    "Mnemmonic": "VR_EXPL_COSTS_BY_REVENUE"
+  },
+  {
+    "Id": 338,
+    "Mnemmonic": "VR_PROVEN_REPLACEMENT_RATIO"
+  },
+  {
+    "Id": 339,
+    "Mnemmonic": "VR_EXPLO_COST_BY_REV_3YR_CAGR"
+  },
+  {
+    "Id": 340,
+    "Mnemmonic": "VR_DRILL_COSTS_BY_NET_DRILLED_WELLS"
+  },
+  {
+    "Id": 341,
+    "Mnemmonic": "VR_COGS_BY_TOT_PROD_WELLS"
+  },
+  {
+    "Id": 342,
+    "Mnemmonic": "IQ_POLICY_BENEFITS"
+  },
+  {
+    "Id": 343,
+    "Mnemmonic": "IQ_INT_EXP_TOTAL"
+  },
+  {
+    "Id": 344,
+    "Mnemmonic": "IQ_TOTAL_LOANS"
+  },
+  {
+    "Id": 345,
+    "Mnemmonic": "IQ_SALARY"
+  },
+  {
+    "Id": 346,
+    "Mnemmonic": "IQ_TOTAL_DEPOSITS"
+  },
+  {
+    "Id": 347,
+    "Mnemmonic": "IQ_TOTAL_EQUITY"
+  },
+  {
+    "Id": 348,
+    "Mnemmonic": "IQ_GW_INTAN"
+  },
+  {
+    "Id": 349,
+    "Mnemmonic": "IQ_CURRENT_PORT_DEBT_BNK"
+  },
+  {
+    "Id": 350,
+    "Mnemmonic": "IQ_TOTAL_DEBT"
+  },
+  {
+    "Id": 351,
+    "Mnemmonic": "IQ_NON_PERFORMING_ASSETS"
+  },
+  {
+    "Id": 352,
+    "Mnemmonic": "IQ_FULL_TIME"
+  },
+  {
+    "Id": 353,
+    "Mnemmonic": "IQ_TOTAL_OPER_EXPEN"
+  },
+  {
+    "Id": 354,
+    "Mnemmonic": "IQ_GROSS_WRITTEN"
+  },
+  {
+    "Id": 355,
+    "Mnemmonic": "IQ_NET_WRITTEN"
+  },
+  {
+    "Id": 356,
+    "Mnemmonic": "VR_DEV_COST_FY2"
+  },
+  {
+    "Id": 357,
+    "Mnemmonic": "VR_PROD_COST_FY2"
+  },
+  {
+    "Id": 358,
+    "Mnemmonic": "VR_REVENUE_FY2"
+  },
+  {
+    "Id": 359,
+    "Mnemmonic": "VR_DEV_PROD_COSTS_BY_REV_FY2"
+  },
+  {
+    "Id": 360,
+    "Mnemmonic": "IQ_OG_EXPLORATION_DEVELOPMENT_COST"
+  },
+  {
+    "Id": 361,
+    "Mnemmonic": "IQ_MC_TOTAL_MEMBERSHIP"
+  },
+  {
+    "Id": 362,
+    "Mnemmonic": "IQ_OG_PRODUCTION_COST"
+  },
+  {
+    "Id": 363,
+    "Mnemmonic": "IQ_RETURN_ASSETS"
+  },
+  {
+    "Id": 364,
+    "Mnemmonic": "IQ_OTHER_NON_OPER_EXP"
+  },
+  {
+    "Id": 365,
+    "Mnemmonic": "VR_SGA_SAVINGS"
+  },
+  {
+    "Id": 366,
+    "Mnemmonic": "VR_SALARIES_SAVINGS"
+  },
+  {
+    "Id": 367,
+    "Mnemmonic": "VR_NON_OPT_EXP_SAVINGS"
+  },
+  {
+    "Id": 368,
+    "Mnemmonic": "VR_COGS_SAVINGS"
+  },
+  {
+    "Id": 369,
+    "Mnemmonic": "IQ_LL"
+  },
+  {
+    "Id": 370,
+    "Mnemmonic": "IQ_RETAIL_GROSS_MARGIN"
+  },
+  {
+    "Id": 371,
+    "Mnemmonic": "VR_COGS_PER_TOT_PROD_WELLS"
+  },
+  {
+    "Id": 372,
+    "Mnemmonic": "VR_PREMIUM_PER_REV"
+  },
+  {
+    "Id": 388,
+    "Mnemmonic": "VR_SALARIES_EXP_BY_REVENUE"
+  },
+  {
+    "Id": 374,
+    "Mnemmonic": "VR_NON_OPER_EXP_PER_REV"
+  },
+  {
+    "Id": 375,
+    "Mnemmonic": "VR_CURR_ASSET_BY_TOT_ASSETS"
+  },
+  {
+    "Id": 376,
+    "Mnemmonic": "IQ_CASH_ST"
+  },
+  {
+    "Id": 377,
+    "Mnemmonic": "IQ_OG_TOTAL_PROVED_RESERVES_GAS"
+  },
+  {
+    "Id": 378,
+    "Mnemmonic": "VR_OPER_EXP_PER_REVENUE_PERCENT"
+  },
+  {
+    "Id": 379,
+    "Mnemmonic": "VR_OPER_EXP"
+  },
+  {
+    "Id": 380,
+    "Mnemmonic": "VR_REV_BANKING_WATERFALL"
+  },
+  {
+    "Id": 381,
+    "Mnemmonic": "VR_SGA_ENERGY_WATERFALL"
+  },
+  {
+    "Id": 382,
+    "Mnemmonic": "VR_OTHER_EXP_ENERGY_WATERFALL"
+  },
+  {
+    "Id": 383,
+    "Mnemmonic": "VR_OPER_EXPENSE_BANKING_WATERFALL"
+  },
+  {
+    "Id": 384,
+    "Mnemmonic": "VR_EMPLOYEE_RM"
+  },
+  {
+    "Id": 385,
+    "Mnemmonic": "IQ_TOTAL_UNUSUAL"
+  },
+  {
+    "Id": 386,
+    "Mnemmonic": "VR_NET_INCOME_MARGIN_BANKING"
+  },
+  {
+    "Id": 387,
+    "Mnemmonic": "VR_CAGR_BANKING"
+  },
+  {
+    "Id": 389,
+    "Mnemmonic": "IQ_CURRENT_RATIO"
+  },
+  {
+    "Id": 390,
+    "Mnemmonic": "IQ_QUICK_RATIO"
+  },
+  {
+    "Id": 391,
+    "Mnemmonic": "VR_OPER_EXP_PER_REV"
+  },
+  {
+    "Id": 392,
+    "Mnemmonic": "VR_EBT_MARGIN_POST_COST"
+  },
+  {
+    "Id": 393,
+    "Mnemmonic": "VR_ROCE_3_YR_CAGR_PCT"
+  },
+  {
+    "Id": 394,
+    "Mnemmonic": "IQ_OTHER_REV"
+  },
+  {
+    "Id": 395,
+    "Mnemmonic": "VR_NON_INT_INC"
+  },
+  {
+    "Id": 396,
+    "Mnemmonic": "VR_TOTAL_REV"
+  },
+  {
+    "Id": 397,
+    "Mnemmonic": "VR_COGS_PER_REVENUE"
+  },
+  {
+    "Id": 398,
+    "Mnemmonic": "IQ_NET_TO_GROSS_EARNED"
+  },
+  {
+    "Id": 399,
+    "Mnemmonic": "IQ_OG_EXPLORATION_COSTS"
+  },
+  {
+    "Id": 400,
+    "Mnemmonic": "IQ_EBT_EXCL_MARGIN"
+  },
+  {
+    "Id": 401,
+    "Mnemmonic": "IQ_NET_PREMIUMS_WRITTEN_AVG_STATUTORY_SURPLUS"
+  },
+  {
+    "Id": 422,
+    "Mnemmonic": "5"
+  },
+  {
+    "Id": 403,
+    "Mnemmonic": "VR_OTH_OPER_EXP_RETAIL_WATERFALL"
+  },
+  {
+    "Id": 404,
+    "Mnemmonic": "VR_OTHER_OPER_EXPENSE_BANKING_WATERFALL"
+  },
+  {
+    "Id": 405,
+    "Mnemmonic": "VR_OTHER_COSTS_INSURANCE_WATERFALL"
+  },
+  {
+    "Id": 406,
+    "Mnemmonic": "VR_TOT_OPER_EXP_ENERGY_WATERFALL"
+  },
+  {
+    "Id": 407,
+    "Mnemmonic": "VR_TOTAL_REV_LTM_MINUS_12"
+  },
+  {
+    "Id": 408,
+    "Mnemmonic": "VR_TOTAL_REV_LTM_MINUS_4"
+  },
+  {
+    "Id": 409,
+    "Mnemmonic": "VR_PRODUCTION"
+  },
+  {
+    "Id": 410,
+    "Mnemmonic": "VR_NPA_BY_TOTAL_LOANS"
+  },
+  {
+    "Id": 411,
+    "Mnemmonic": "IQ_TOTAL_PROVED_RESERVES_NGL"
+  },
+  {
+    "Id": 412,
+    "Mnemmonic": "VR_CAP_EMPLOYED"
+  },
+  {
+    "Id": 413,
+    "Mnemmonic": "VR_CAP_INVESTED"
+  },
+  {
+    "Id": 414,
+    "Mnemmonic": "VR_TOT_CAPITAL_BANKING"
+  },
+  {
+    "Id": 415,
+    "Mnemmonic": "IQ_TIER_1_CAPITAL"
+  },
+  {
+    "Id": 416,
+    "Mnemmonic": "IQ_TIER_2_CAPITAL"
+  },
+  {
+    "Id": 417,
+    "Mnemmonic": "VR_CASH_CONV_CYCLE"
+  },
+  {
+    "Id": 418,
+    "Mnemmonic": "IQ_TIER_ONE_CAPITAL"
+  },
+  {
+    "Id": 419,
+    "Mnemmonic": "IQ_TIER_TWO_CAPITAL"
+  },
+  {
+    "Id": 420,
+    "Mnemmonic": "IQ_PERIODDATE_BS"
+  },
+  {
+    "Id": 421,
+    "Mnemmonic": "VR_RD_SPEND_PER_REV"
+  },
+  {
+    "Id": 423,
+    "Mnemmonic": "VR_1YR_TSR"
+  },
+  {
+    "Id": 424,
+    "Mnemmonic": "VR_REV_3_YR_AVERAGE"
+  },
+  {
+    "Id": 425,
+    "Mnemmonic": "VR_RD_SPEND_PER_OVERALL_SPEND"
+  },
+  {
+    "Id": 426,
+    "Mnemmonic": "VR_RD_SPEND_PER_DRUGS_PIPELINE"
+  },
+  {
+    "Id": 427,
+    "Mnemmonic": "IQ_PHARMBIO_NUMBER_PROD_CLINICAL_DEV"
+  },
+  {
+    "Id": 428,
+    "Mnemmonic": "IQ_PHARMBIO_NUMBER_PROD_PHASE_I"
+  },
+  {
+    "Id": 429,
+    "Mnemmonic": "IQ_PHARMBIO_NUMBER_PROD_PHASE_II"
+  },
+  {
+    "Id": 430,
+    "Mnemmonic": "IQ_PHARMBIO_NUMBER_PROD_PHASE_III"
+  },
+  {
+    "Id": 431,
+    "Mnemmonic": "IQ_PHARMBIO_NUMBER_PROD_PRE_REGISTRATION"
+  },
+  {
+    "Id": 432,
+    "Mnemmonic": "IQ_PHARMBIO_NUMBER_PROD_APPROVED_DURING_PERIOD"
+  },
+  {
+    "Id": 433,
+    "Mnemmonic": "IQ_PHARMBIO_NUMBER_PROD_LAUNCHED_DURING_PERIOD"
+  },
+  {
+    "Id": 434,
+    "Mnemmonic": "VR_PRE_REG_LAUNCHED"
+  },
+  {
+    "Id": 435,
+    "Mnemmonic": "VR_TOT_DRUGS_PIPELINE"
+  },
+  {
+    "Id": 436,
+    "Mnemmonic": "VR_DRUGS_FINAL_STAGES"
+  },
+  {
+    "Id": 437,
+    "Mnemmonic": "VR_RD_SPEND_PER_DRUGS_FINAL_STAGES"
+  },
+  {
+    "Id": 438,
+    "Mnemmonic": "VR_RD_SPEND_PER_REV_PHARMA"
+  },
+  {
+    "Id": 439,
+    "Mnemmonic": "VR_COGS_PER_REV_PHARMA"
+  },
+  {
+    "Id": 440,
+    "Mnemmonic": "VR_SGA_PER_REV_PHARMA"
+  },
+  {
+    "Id": 441,
+    "Mnemmonic": "VR_EBIT_PER_REV_PHARMA"
+  },
+  {
+    "Id": 442,
+    "Mnemmonic": "IQ_REVENUE_EST_CIQ"
+  },
+  {
+    "Id": 443,
+    "Mnemmonic": "IQ_PHARMBIO_NUMBER_PROD_PRE_CLINICAL_TRIALS"
+  },
+  {
+    "Id": 444,
+    "Mnemmonic": "VR_4_YR_REV_CAGR"
+  },
+  {
+    "Id": 445,
+    "Mnemmonic": "VR_CASH_CONVERSION_CYCLE"
+  },
+  {
+    "Id": 446,
+    "Mnemmonic": "VR_EV_IC"
+  },
+  {
+    "Id": 447,
+    "Mnemmonic": "IQ_GROSS_MARGIN_EST_CIQ"
+  },
+  {
+    "Id": 448,
+    "Mnemmonic": "IQ_EBIT_EST_CIQ"
+  }
+]
