@@ -1,7 +1,6 @@
 ﻿using ClosedXML.Excel;
 using System.Text.Json;
 using App;
-using DocumentFormat.OpenXml.Bibliography;
 
 var path = System.IO.Path.Combine(Directory.GetCurrentDirectory(), "Data", "mnemonic_lists.xlsx");
 if (!File.Exists(path))
@@ -20,7 +19,6 @@ if (!File.Exists(jsonPath))
 var jsonText = File.ReadAllText(jsonPath);
 var items = JsonSerializer.Deserialize<List<Mnemonics>>(jsonText) 
             ?? new List<Mnemonics>();
-
 
 try
 {
